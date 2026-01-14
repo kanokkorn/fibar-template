@@ -1,0 +1,10 @@
+<section>
+    <h2>Welcome to the Stack</h2>
+    <p>This page is served by Go, styled with Pico, and reactive via HTMX.</p>
+    
+    <div id="result">
+        <button hx-post="/clicked" hx-target="#result" hx-swap="outerHTML">
+            Click Me (HTMX Test)
+        </button>
+    </div>
+</section>
