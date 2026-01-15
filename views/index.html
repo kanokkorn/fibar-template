@@ -1,10 +1,24 @@
-<section>
-    <h2>Welcome to the Stack</h2>
-    <p>This page is served by Go, styled with Pico, and reactive via HTMX.</p>
-    
+<div class="hero" style="text-align: center;">
+    <h1>Welcome to Fibar</h1>
+    <p>A modern web stack using Go, Pico.css, and HTMX.</p>
     <div id="result">
         <button hx-post="/clicked" hx-target="#result" hx-swap="outerHTML">
             Click Me (HTMX Test)
         </button>
     </div>
-</section>
+</div>
+
+<div class="grid">
+    <article>
+        <header>Go Backend</header>
+        Powerful and efficient backend services.
+    </article>
+    <article>
+        <header>Pico.css</header>
+        Minimalist CSS for clean and fast styling.
+    </article>
+    <article>
+        <header>HTMX</header>
+        Dynamic and interactive user experiences.
+    </article>
+</div>

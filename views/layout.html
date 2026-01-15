@@ -6,17 +6,48 @@
     <link rel="stylesheet" href="/static/static/css/pico.min.css">
     <script src="/static/static/js/htmx.min.js"></script>
     <title>{{.Title}}</title>
+    <style>
+        :root {
+            --pico-primary: #f59e0b;
+            --pico-primary-hover: #fbbf24;
+            --pico-primary-focus: rgba(245, 158, 11, 0.25);
+            --pico-background-color: #f8fafc;
+            --pico-card-background-color: #ffffff;
+            --pico-card-border-color: #e2e8f0;
+            --pico-spacing: 1.25rem;
+        }
+        .hero {
+            padding: 4rem 0;
+        }
+        button {
+            background-color: var(--pico-primary);
+            border-color: var(--pico-primary);
+            color: #fff;
+        }
+        button:hover {
+            background-color: var(--pico-primary-hover);
+            border-color: var(--pico-primary-hover);
+        }
+    </style>
 </head>
 <body>
-    <nav class="container">
-        <ul><li><strong>Fibar</strong></li></ul>
+    <nav class="container-fluid">
         <ul>
-            <li><a href="#">About</a></li>
-            <li><a href="#" role="button">Contact</a></li>
+            <li><strong><a href="/" class="contrast">Fibar</a></strong></li>
+        </ul>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
         </ul>
     </nav>
     <main class="container">
-        {{embed}}
+        <section>
+            {{embed}}
+        </section>
     </main>
+    <footer class="container">
+        <small>Built with <a href="https://picocss.com">Pico.css</a> and <a href="https://htmx.org">HTMX</a></small>
+    </footer>
 </body>
 </html>
